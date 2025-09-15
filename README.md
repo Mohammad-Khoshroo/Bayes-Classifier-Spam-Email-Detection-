@@ -1,1 +1,1 @@
-# Bayes-Classifier-Spam-Email-Detection-
+# Bayes-Classifier-Spam-Email-Detection
